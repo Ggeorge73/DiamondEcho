@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-28T20:21:02.134Z",
+  "generated_at": "2026-11-29T00:27:54.763Z",
   "window_days": 28,
   "slos": [
     {
@@ -66,7 +66,7 @@
       "attainment": 1,
       "budget_remaining": 1,
       "burn": {
-        "1h": 0,
+        "1h": null,
         "6h": 0,
         "3d": 0
       },
@@ -92,7 +92,7 @@
       "attainment": 0.741935,
       "budget_remaining": -4.1613,
       "burn": {
-        "1h": 10,
+        "1h": null,
         "6h": 10,
         "3d": 7.5
       },
@@ -144,7 +144,7 @@
       "attainment": 0.989362,
       "budget_remaining": -1.1277,
       "burn": {
-        "1h": 0,
+        "1h": null,
         "6h": 0,
         "3d": 0
       },
@@ -170,7 +170,7 @@
       "attainment": 0.96875,
       "budget_remaining": -5.25,
       "burn": {
-        "1h": 0,
+        "1h": null,
         "6h": 0,
         "3d": 0
       },
@@ -221,8 +221,8 @@
   ],
   "probe_interval_minutes": 5,
   "inputs": {
-    "history_files": 15,
-    "lines": 92,
+    "history_files": 16,
+    "lines": 93,
     "skipped_lines": 0,
     "unknown_slis": []
   }
