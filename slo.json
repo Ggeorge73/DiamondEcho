@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-30T08:02:05.412Z",
+  "generated_at": "2026-11-30T20:18:47.659Z",
   "window_days": 28,
   "slos": [
     {
@@ -66,8 +66,8 @@
       "attainment": 1,
       "budget_remaining": 1,
       "burn": {
-        "1h": 0,
-        "6h": 0,
+        "1h": null,
+        "6h": null,
         "3d": 0
       },
       "enough_data": false,
@@ -92,8 +92,8 @@
       "attainment": 0.736111,
       "budget_remaining": -4.2778,
       "burn": {
-        "1h": 0,
-        "6h": 0,
+        "1h": null,
+        "6h": null,
         "3d": 6.67
       },
       "enough_data": false,
@@ -144,8 +144,8 @@
       "attainment": 0.990826,
       "budget_remaining": -0.8349,
       "burn": {
-        "1h": 0,
-        "6h": 0,
+        "1h": null,
+        "6h": null,
         "3d": 0
       },
       "enough_data": false,
@@ -170,8 +170,8 @@
       "attainment": 0.972973,
       "budget_remaining": -4.4054,
       "burn": {
-        "1h": 0,
-        "6h": 0,
+        "1h": null,
+        "6h": null,
         "3d": 0
       },
       "enough_data": false,
