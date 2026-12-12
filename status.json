@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-12T07:37:28.293Z",
+  "updated_at": "2026-12-12T08:48:24.204Z",
   "overall": "operational",
   "components": {
     "public-site": {
@@ -8,7 +8,8 @@
       "state": "operational",
       "since": "2026-11-14T02:36:24.108Z",
       "checks": [
-        "edge-www-redirect"
+        "edge-www-redirect",
+        "public-www-redirect"
       ]
     },
     "search": {
@@ -19,12 +20,42 @@
         "search-idx-provider"
       ]
     },
+    "calculators": {
+      "name": "Intelligence calculators",
+      "state": "operational",
+      "since": "2026-12-12T08:48:24.204Z",
+      "checks": [
+        "calculators-api-analyze"
+      ]
+    },
+    "inquiry": {
+      "name": "Inquiry form",
+      "state": "operational",
+      "since": "2026-12-12T08:48:24.204Z",
+      "checks": [
+        "inquiry-preflight",
+        "inquiry-queue",
+        "inquiry-route"
+      ]
+    },
     "api": {
       "name": "API",
       "state": "operational",
       "since": "2026-11-14T02:36:24.108Z",
       "checks": [
-        "api-docs-off"
+        "api-cors-allowed",
+        "api-cors-refused",
+        "api-docs-off",
+        "api-health",
+        "api-identity"
+      ]
+    },
+    "staff-site": {
+      "name": "Staff site",
+      "state": "operational",
+      "since": "2026-12-12T08:48:24.204Z",
+      "checks": [
+        "staff-api-auth"
       ]
     },
     "dns": {
@@ -41,7 +72,8 @@
         "dns-other-records",
         "dns-staff-resolves",
         "edge-caa",
-        "edge-dnssec"
+        "edge-dnssec",
+        "outside-dns-probe"
       ]
     },
     "tls": {
@@ -495,12 +527,232 @@
       "observed": {
         "caa": "absent"
       }
+    },
+    "outside-dns-probe": {
+      "name": "Monitor can reach the internet",
+      "component": "dns",
+      "severity": "sev4",
+      "suite": "fast",
+      "ok": true,
+      "status": 200,
+      "latency_ms": 143,
+      "detail": "",
+      "checked_at": "2026-12-12T08:48:24.148Z",
+      "consecutive_failures": 0,
+      "consecutive_successes": 1,
+      "last_ok_at": "2026-12-12T08:48:24.148Z",
+      "last_failure_at": null,
+      "failing_since": null,
+      "suites": [
+        "fast"
+      ],
+      "observed": {}
+    },
+    "public-www-redirect": {
+      "name": "www address redirects to the site",
+      "component": "public-site",
+      "severity": "sev2",
+      "suite": "fast",
+      "ok": true,
+      "status": 301,
+      "latency_ms": 67,
+      "detail": "",
+      "checked_at": "2026-12-12T08:48:24.148Z",
+      "consecutive_failures": 0,
+      "consecutive_successes": 1,
+      "last_ok_at": "2026-12-12T08:48:24.148Z",
+      "last_failure_at": null,
+      "failing_since": null,
+      "suites": [
+        "fast"
+      ],
+      "observed": {}
+    },
+    "api-health": {
+      "name": "API is up",
+      "component": "api",
+      "severity": "sev2",
+      "suite": "fast",
+      "ok": true,
+      "status": 200,
+      "latency_ms": 5655,
+      "detail": "",
+      "checked_at": "2026-12-12T08:48:24.148Z",
+      "consecutive_failures": 0,
+      "consecutive_successes": 1,
+      "last_ok_at": "2026-12-12T08:48:24.148Z",
+      "last_failure_at": null,
+      "failing_since": null,
+      "suites": [
+        "fast"
+      ],
+      "observed": {}
+    },
+    "api-identity": {
+      "name": "API identity",
+      "component": "api",
+      "severity": "sev2",
+      "suite": "fast",
+      "ok": true,
+      "status": 200,
+      "latency_ms": 30,
+      "detail": "",
+      "checked_at": "2026-12-12T08:48:24.148Z",
+      "consecutive_failures": 0,
+      "consecutive_successes": 1,
+      "last_ok_at": "2026-12-12T08:48:24.148Z",
+      "last_failure_at": null,
+      "failing_since": null,
+      "suites": [
+        "fast"
+      ],
+      "observed": {}
+    },
+    "api-cors-allowed": {
+      "name": "API accepts calls from the website",
+      "component": "api",
+      "severity": "sev2",
+      "suite": "fast",
+      "ok": true,
+      "status": 200,
+      "latency_ms": 30,
+      "detail": "",
+      "checked_at": "2026-12-12T08:48:24.148Z",
+      "consecutive_failures": 0,
+      "consecutive_successes": 1,
+      "last_ok_at": "2026-12-12T08:48:24.148Z",
+      "last_failure_at": null,
+      "failing_since": null,
+      "suites": [
+        "fast"
+      ],
+      "observed": {}
+    },
+    "api-cors-refused": {
+      "name": "API refuses calls from other sites",
+      "component": "api",
+      "severity": "sev3",
+      "suite": "fast",
+      "ok": true,
+      "status": 200,
+      "latency_ms": 27,
+      "detail": "",
+      "checked_at": "2026-12-12T08:48:24.148Z",
+      "consecutive_failures": 0,
+      "consecutive_successes": 1,
+      "last_ok_at": "2026-12-12T08:48:24.148Z",
+      "last_failure_at": null,
+      "failing_since": null,
+      "suites": [
+        "fast"
+      ],
+      "observed": {}
+    },
+    "calculators-api-analyze": {
+      "name": "Deal analysis service returns the reference figures",
+      "component": "calculators",
+      "severity": "sev2",
+      "suite": "fast",
+      "ok": true,
+      "status": 200,
+      "latency_ms": 37,
+      "detail": "",
+      "checked_at": "2026-12-12T08:48:24.148Z",
+      "consecutive_failures": 0,
+      "consecutive_successes": 1,
+      "last_ok_at": "2026-12-12T08:48:24.148Z",
+      "last_failure_at": null,
+      "failing_since": null,
+      "suites": [
+        "fast"
+      ],
+      "observed": {}
+    },
+    "inquiry-preflight": {
+      "name": "Inquiry form is allowed to send from the website",
+      "component": "inquiry",
+      "severity": "sev2",
+      "suite": "fast",
+      "ok": true,
+      "status": 200,
+      "latency_ms": 26,
+      "detail": "",
+      "checked_at": "2026-12-12T08:48:24.148Z",
+      "consecutive_failures": 0,
+      "consecutive_successes": 1,
+      "last_ok_at": "2026-12-12T08:48:24.148Z",
+      "last_failure_at": null,
+      "failing_since": null,
+      "suites": [
+        "fast"
+      ],
+      "observed": {}
+    },
+    "inquiry-route": {
+      "name": "Inquiry route exists",
+      "component": "inquiry",
+      "severity": "sev2",
+      "suite": "fast",
+      "ok": true,
+      "status": 405,
+      "latency_ms": 41,
+      "detail": "",
+      "checked_at": "2026-12-12T08:48:24.148Z",
+      "consecutive_failures": 0,
+      "consecutive_successes": 1,
+      "last_ok_at": "2026-12-12T08:48:24.148Z",
+      "last_failure_at": null,
+      "failing_since": null,
+      "suites": [
+        "fast"
+      ],
+      "observed": {}
+    },
+    "inquiry-queue": {
+      "name": "Inquiry queue is switched on",
+      "component": "inquiry",
+      "severity": "sev2",
+      "suite": "fast",
+      "ok": true,
+      "status": 401,
+      "latency_ms": 29,
+      "detail": "",
+      "checked_at": "2026-12-12T08:48:24.148Z",
+      "consecutive_failures": 0,
+      "consecutive_successes": 1,
+      "last_ok_at": "2026-12-12T08:48:24.148Z",
+      "last_failure_at": null,
+      "failing_since": null,
+      "suites": [
+        "fast"
+      ],
+      "observed": {}
+    },
+    "staff-api-auth": {
+      "name": "Staff API asks for sign-in",
+      "component": "staff-site",
+      "severity": "sev2",
+      "suite": "fast",
+      "ok": true,
+      "status": 401,
+      "latency_ms": 27,
+      "detail": "",
+      "checked_at": "2026-12-12T08:48:24.148Z",
+      "consecutive_failures": 0,
+      "consecutive_successes": 1,
+      "last_ok_at": "2026-12-12T08:48:24.148Z",
+      "last_failure_at": null,
+      "failing_since": null,
+      "suites": [
+        "fast"
+      ],
+      "observed": {}
     }
   },
   "last_runs": {
     "fast": {
-      "at": "2026-11-30T21:18:25.119Z",
-      "region": "northcentralus"
+      "at": "2026-12-12T08:48:17.146Z",
+      "region": "eastus"
     },
     "slow": {
       "at": "2026-12-12T07:37:20.798Z",

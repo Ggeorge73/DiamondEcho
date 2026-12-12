@@ -341,10 +341,197 @@
         "oks": 111,
         "failing_since": null,
         "recent": "111111111111"
+      },
+      "outside-dns-probe": {
+        "name": "Monitor can reach the internet",
+        "component": "dns",
+        "severity": "sev4",
+        "fail_severity": "sev4",
+        "ok": true,
+        "status": 200,
+        "detail": "",
+        "at": "2026-12-12T08:48:24.148Z",
+        "suites": [
+          "fast"
+        ],
+        "fails": 0,
+        "oks": 1,
+        "failing_since": null,
+        "recent": "1"
+      },
+      "public-www-redirect": {
+        "name": "www address redirects to the site",
+        "component": "public-site",
+        "severity": "sev2",
+        "fail_severity": "sev2",
+        "ok": true,
+        "status": 301,
+        "detail": "",
+        "at": "2026-12-12T08:48:24.148Z",
+        "suites": [
+          "fast"
+        ],
+        "fails": 0,
+        "oks": 1,
+        "failing_since": null,
+        "recent": "1"
+      },
+      "api-health": {
+        "name": "API is up",
+        "component": "api",
+        "severity": "sev2",
+        "fail_severity": "sev2",
+        "ok": true,
+        "status": 200,
+        "detail": "",
+        "at": "2026-12-12T08:48:24.148Z",
+        "suites": [
+          "fast"
+        ],
+        "fails": 0,
+        "oks": 1,
+        "failing_since": null,
+        "recent": "1"
+      },
+      "api-identity": {
+        "name": "API identity",
+        "component": "api",
+        "severity": "sev2",
+        "fail_severity": "sev2",
+        "ok": true,
+        "status": 200,
+        "detail": "",
+        "at": "2026-12-12T08:48:24.148Z",
+        "suites": [
+          "fast"
+        ],
+        "fails": 0,
+        "oks": 1,
+        "failing_since": null,
+        "recent": "1"
+      },
+      "api-cors-allowed": {
+        "name": "API accepts calls from the website",
+        "component": "api",
+        "severity": "sev2",
+        "fail_severity": "sev2",
+        "ok": true,
+        "status": 200,
+        "detail": "",
+        "at": "2026-12-12T08:48:24.148Z",
+        "suites": [
+          "fast"
+        ],
+        "fails": 0,
+        "oks": 1,
+        "failing_since": null,
+        "recent": "1"
+      },
+      "api-cors-refused": {
+        "name": "API refuses calls from other sites",
+        "component": "api",
+        "severity": "sev3",
+        "fail_severity": "sev3",
+        "ok": true,
+        "status": 200,
+        "detail": "",
+        "at": "2026-12-12T08:48:24.148Z",
+        "suites": [
+          "fast"
+        ],
+        "fails": 0,
+        "oks": 1,
+        "failing_since": null,
+        "recent": "1"
+      },
+      "calculators-api-analyze": {
+        "name": "Deal analysis service returns the reference figures",
+        "component": "calculators",
+        "severity": "sev2",
+        "fail_severity": "sev2",
+        "ok": true,
+        "status": 200,
+        "detail": "",
+        "at": "2026-12-12T08:48:24.148Z",
+        "suites": [
+          "fast"
+        ],
+        "fails": 0,
+        "oks": 1,
+        "failing_since": null,
+        "recent": "1"
+      },
+      "inquiry-preflight": {
+        "name": "Inquiry form is allowed to send from the website",
+        "component": "inquiry",
+        "severity": "sev2",
+        "fail_severity": "sev2",
+        "ok": true,
+        "status": 200,
+        "detail": "",
+        "at": "2026-12-12T08:48:24.148Z",
+        "suites": [
+          "fast"
+        ],
+        "fails": 0,
+        "oks": 1,
+        "failing_since": null,
+        "recent": "1"
+      },
+      "inquiry-route": {
+        "name": "Inquiry route exists",
+        "component": "inquiry",
+        "severity": "sev2",
+        "fail_severity": "sev2",
+        "ok": true,
+        "status": 405,
+        "detail": "",
+        "at": "2026-12-12T08:48:24.148Z",
+        "suites": [
+          "fast"
+        ],
+        "fails": 0,
+        "oks": 1,
+        "failing_since": null,
+        "recent": "1"
+      },
+      "inquiry-queue": {
+        "name": "Inquiry queue is switched on",
+        "component": "inquiry",
+        "severity": "sev2",
+        "fail_severity": "sev2",
+        "ok": true,
+        "status": 401,
+        "detail": "",
+        "at": "2026-12-12T08:48:24.148Z",
+        "suites": [
+          "fast"
+        ],
+        "fails": 0,
+        "oks": 1,
+        "failing_since": null,
+        "recent": "1"
+      },
+      "staff-api-auth": {
+        "name": "Staff API asks for sign-in",
+        "component": "staff-site",
+        "severity": "sev2",
+        "fail_severity": "sev2",
+        "ok": true,
+        "status": 401,
+        "detail": "",
+        "at": "2026-12-12T08:48:24.148Z",
+        "suites": [
+          "fast"
+        ],
+        "fails": 0,
+        "oks": 1,
+        "failing_since": null,
+        "recent": "1"
       }
     },
     "runs": {
-      "fast": "2026-11-30T21:18:25.119Z",
+      "fast": "2026-12-12T08:48:17.146Z",
       "slow": "2026-12-12T07:37:20.798Z"
     },
     "blind": {
@@ -352,9 +539,9 @@
       "since": null
     },
     "cloudflare": {
-      "streak": 44,
-      "since": "2026-12-01T09:59:54.124Z",
-      "active": true
+      "streak": 0,
+      "since": null,
+      "active": false
     },
     "incidents": {
       "monitoring": {
@@ -368,7 +555,7 @@
         "hand_closed": false,
         "webhooked": true,
         "budget_noted": [],
-        "clear": 0,
+        "clear": 1,
         "ever": [],
         "hard": false,
         "reason": "Cloudflare has refused the monitor's requests to the website in 44 runs since 2026-12-01T09:59:54.124Z, while nothing else failed. Visitors may be fine; the monitor cannot see the pages. The fast checks have not run since 2026-11-30T21:18:25.119Z (more than 45 minutes)",
@@ -381,7 +568,7 @@
       "monitoring": []
     },
     "comment_reads": {
-      "127": "2026-12-12T07:37:28.412Z"
+      "127": "2026-12-12T08:48:24.318Z"
     }
   },
   "open": [
