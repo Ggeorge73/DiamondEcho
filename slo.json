@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T20:31:53.517Z",
+  "generated_at": "2026-12-19T22:00:00.357Z",
   "window_days": 28,
   "slos": [
     {
@@ -222,7 +222,7 @@
   "probe_interval_minutes": 5,
   "inputs": {
     "history_files": 29,
-    "lines": 146,
+    "lines": 147,
     "skipped_lines": 0,
     "unknown_slis": []
   }
