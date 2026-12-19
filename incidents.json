@@ -350,14 +350,14 @@
         "ok": true,
         "status": 200,
         "detail": "",
-        "at": "2026-12-19T01:43:15.859Z",
+        "at": "2026-12-19T23:27:57.043Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 6,
+        "oks": 7,
         "failing_since": null,
-        "recent": "111111"
+        "recent": "1111111"
       },
       "public-www-redirect": {
         "name": "www address redirects to the site",
@@ -367,14 +367,14 @@
         "ok": true,
         "status": 301,
         "detail": "",
-        "at": "2026-12-19T01:43:15.859Z",
+        "at": "2026-12-19T23:27:57.043Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 6,
+        "oks": 7,
         "failing_since": null,
-        "recent": "111111"
+        "recent": "1111111"
       },
       "api-health": {
         "name": "API is up",
@@ -384,14 +384,14 @@
         "ok": true,
         "status": 200,
         "detail": "",
-        "at": "2026-12-19T01:43:15.859Z",
+        "at": "2026-12-19T23:27:57.043Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 6,
+        "oks": 7,
         "failing_since": null,
-        "recent": "111111"
+        "recent": "1111111"
       },
       "api-identity": {
         "name": "API identity",
@@ -401,14 +401,14 @@
         "ok": true,
         "status": 200,
         "detail": "",
-        "at": "2026-12-19T01:43:15.859Z",
+        "at": "2026-12-19T23:27:57.043Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 6,
+        "oks": 7,
         "failing_since": null,
-        "recent": "111111"
+        "recent": "1111111"
       },
       "api-cors-allowed": {
         "name": "API accepts calls from the website",
@@ -418,14 +418,14 @@
         "ok": true,
         "status": 200,
         "detail": "",
-        "at": "2026-12-19T01:43:15.859Z",
+        "at": "2026-12-19T23:27:57.043Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 6,
+        "oks": 7,
         "failing_since": null,
-        "recent": "111111"
+        "recent": "1111111"
       },
       "api-cors-refused": {
         "name": "API refuses calls from other sites",
@@ -435,14 +435,14 @@
         "ok": true,
         "status": 200,
         "detail": "",
-        "at": "2026-12-19T01:43:15.859Z",
+        "at": "2026-12-19T23:27:57.043Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 6,
+        "oks": 7,
         "failing_since": null,
-        "recent": "111111"
+        "recent": "1111111"
       },
       "calculators-api-analyze": {
         "name": "Deal analysis service returns the reference figures",
@@ -452,14 +452,14 @@
         "ok": true,
         "status": 200,
         "detail": "",
-        "at": "2026-12-19T01:43:15.859Z",
+        "at": "2026-12-19T23:27:57.043Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 6,
+        "oks": 7,
         "failing_since": null,
-        "recent": "111111"
+        "recent": "1111111"
       },
       "inquiry-preflight": {
         "name": "Inquiry form is allowed to send from the website",
@@ -469,14 +469,14 @@
         "ok": true,
         "status": 200,
         "detail": "",
-        "at": "2026-12-19T01:43:15.859Z",
+        "at": "2026-12-19T23:27:57.043Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 6,
+        "oks": 7,
         "failing_since": null,
-        "recent": "111111"
+        "recent": "1111111"
       },
       "inquiry-route": {
         "name": "Inquiry route exists",
@@ -486,14 +486,14 @@
         "ok": true,
         "status": 405,
         "detail": "",
-        "at": "2026-12-19T01:43:15.859Z",
+        "at": "2026-12-19T23:27:57.043Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 6,
+        "oks": 7,
         "failing_since": null,
-        "recent": "111111"
+        "recent": "1111111"
       },
       "inquiry-queue": {
         "name": "Inquiry queue is switched on",
@@ -503,14 +503,14 @@
         "ok": true,
         "status": 401,
         "detail": "",
-        "at": "2026-12-19T01:43:15.859Z",
+        "at": "2026-12-19T23:27:57.043Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 6,
+        "oks": 7,
         "failing_since": null,
-        "recent": "111111"
+        "recent": "1111111"
       },
       "staff-api-auth": {
         "name": "Staff API asks for sign-in",
@@ -520,18 +520,18 @@
         "ok": true,
         "status": 401,
         "detail": "",
-        "at": "2026-12-19T01:43:15.859Z",
+        "at": "2026-12-19T23:27:57.043Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 6,
+        "oks": 7,
         "failing_since": null,
-        "recent": "111111"
+        "recent": "1111111"
       }
     },
     "runs": {
-      "fast": "2026-12-19T01:43:08.968Z",
+      "fast": "2026-12-19T23:27:49.319Z",
       "slow": "2026-12-19T21:59:58.641Z"
     },
     "blind": {
@@ -539,9 +539,9 @@
       "since": null
     },
     "cloudflare": {
-      "streak": 8,
-      "since": "2026-12-19T07:01:13.661Z",
-      "active": true
+      "streak": 0,
+      "since": null,
+      "active": false
     },
     "incidents": {
       "monitoring": {
@@ -555,7 +555,7 @@
         "hand_closed": false,
         "webhooked": true,
         "budget_noted": [],
-        "clear": 0,
+        "clear": 1,
         "ever": [],
         "hard": false,
         "reason": "Cloudflare has refused the monitor's requests to the website in 8 runs since 2026-12-19T07:01:13.661Z, while nothing else failed. Visitors may be fine; the monitor cannot see the pages. The fast checks have not run since 2026-12-19T01:43:08.968Z (more than 45 minutes)",
@@ -568,7 +568,7 @@
       "monitoring": []
     },
     "comment_reads": {
-      "127": "2026-12-19T22:00:00.422Z"
+      "127": "2026-12-19T23:27:57.195Z"
     }
   },
   "open": [
