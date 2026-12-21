@@ -350,14 +350,14 @@
         "ok": true,
         "status": 200,
         "detail": "",
-        "at": "2026-12-21T01:19:58.085Z",
+        "at": "2026-12-21T07:29:56.769Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 9,
+        "oks": 10,
         "failing_since": null,
-        "recent": "111111111"
+        "recent": "1111111111"
       },
       "public-www-redirect": {
         "name": "www address redirects to the site",
@@ -367,14 +367,14 @@
         "ok": true,
         "status": 301,
         "detail": "",
-        "at": "2026-12-21T01:19:58.085Z",
+        "at": "2026-12-21T07:29:56.769Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 9,
+        "oks": 10,
         "failing_since": null,
-        "recent": "111111111"
+        "recent": "1111111111"
       },
       "api-health": {
         "name": "API is up",
@@ -384,14 +384,14 @@
         "ok": true,
         "status": 200,
         "detail": "",
-        "at": "2026-12-21T01:19:58.085Z",
+        "at": "2026-12-21T07:29:56.769Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 9,
+        "oks": 10,
         "failing_since": null,
-        "recent": "111111111"
+        "recent": "1111111111"
       },
       "api-identity": {
         "name": "API identity",
@@ -401,14 +401,14 @@
         "ok": true,
         "status": 200,
         "detail": "",
-        "at": "2026-12-21T01:19:58.085Z",
+        "at": "2026-12-21T07:29:56.769Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 9,
+        "oks": 10,
         "failing_since": null,
-        "recent": "111111111"
+        "recent": "1111111111"
       },
       "api-cors-allowed": {
         "name": "API accepts calls from the website",
@@ -418,14 +418,14 @@
         "ok": true,
         "status": 200,
         "detail": "",
-        "at": "2026-12-21T01:19:58.085Z",
+        "at": "2026-12-21T07:29:56.769Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 9,
+        "oks": 10,
         "failing_since": null,
-        "recent": "111111111"
+        "recent": "1111111111"
       },
       "api-cors-refused": {
         "name": "API refuses calls from other sites",
@@ -435,14 +435,14 @@
         "ok": true,
         "status": 200,
         "detail": "",
-        "at": "2026-12-21T01:19:58.085Z",
+        "at": "2026-12-21T07:29:56.769Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 9,
+        "oks": 10,
         "failing_since": null,
-        "recent": "111111111"
+        "recent": "1111111111"
       },
       "calculators-api-analyze": {
         "name": "Deal analysis service returns the reference figures",
@@ -452,14 +452,14 @@
         "ok": true,
         "status": 200,
         "detail": "",
-        "at": "2026-12-21T01:19:58.085Z",
+        "at": "2026-12-21T07:29:56.769Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 9,
+        "oks": 10,
         "failing_since": null,
-        "recent": "111111111"
+        "recent": "1111111111"
       },
       "inquiry-preflight": {
         "name": "Inquiry form is allowed to send from the website",
@@ -469,14 +469,14 @@
         "ok": true,
         "status": 200,
         "detail": "",
-        "at": "2026-12-21T01:19:58.085Z",
+        "at": "2026-12-21T07:29:56.769Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 9,
+        "oks": 10,
         "failing_since": null,
-        "recent": "111111111"
+        "recent": "1111111111"
       },
       "inquiry-route": {
         "name": "Inquiry route exists",
@@ -486,14 +486,14 @@
         "ok": true,
         "status": 405,
         "detail": "",
-        "at": "2026-12-21T01:19:58.085Z",
+        "at": "2026-12-21T07:29:56.769Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 9,
+        "oks": 10,
         "failing_since": null,
-        "recent": "111111111"
+        "recent": "1111111111"
       },
       "inquiry-queue": {
         "name": "Inquiry queue is switched on",
@@ -503,14 +503,14 @@
         "ok": true,
         "status": 401,
         "detail": "",
-        "at": "2026-12-21T01:19:58.085Z",
+        "at": "2026-12-21T07:29:56.769Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 9,
+        "oks": 10,
         "failing_since": null,
-        "recent": "111111111"
+        "recent": "1111111111"
       },
       "staff-api-auth": {
         "name": "Staff API asks for sign-in",
@@ -520,18 +520,18 @@
         "ok": true,
         "status": 401,
         "detail": "",
-        "at": "2026-12-21T01:19:58.085Z",
+        "at": "2026-12-21T07:29:56.769Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 9,
+        "oks": 10,
         "failing_since": null,
-        "recent": "111111111"
+        "recent": "1111111111"
       }
     },
     "runs": {
-      "fast": "2026-12-21T01:19:56.338Z",
+      "fast": "2026-12-21T07:29:48.515Z",
       "slow": "2026-12-21T01:07:50.168Z"
     },
     "blind": {
@@ -548,17 +548,17 @@
         "members": {},
         "severity_since": "2026-12-21T01:07:58.140Z",
         "escalation": 0,
-        "last_comment_at": "2026-12-21T01:07:58.140Z",
+        "last_comment_at": "2026-12-21T07:29:56.919Z",
         "pending": [],
         "acknowledged": false,
         "silenced": false,
         "hand_closed": false,
         "webhooked": true,
         "budget_noted": [],
-        "clear": 1,
+        "clear": 0,
         "ever": [],
         "hard": false,
-        "reason": "The fast checks have not run since 2026-12-20T22:12:14.971Z (more than 45 minutes)",
+        "reason": "The slow checks have not run since 2026-12-21T01:07:50.168Z (more than 3 hours)",
         "cause": "blind"
       }
     },
@@ -568,7 +568,7 @@
       "monitoring": []
     },
     "comment_reads": {
-      "127": "2026-12-21T01:07:58.140Z"
+      "127": "2026-12-21T07:29:56.919Z"
     }
   },
   "open": [
