@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-21T18:50:38.630Z",
+  "updated_at": "2026-12-21T23:35:13.745Z",
   "overall": "unknown",
   "components": {
     "public-site": {
@@ -14,24 +14,24 @@
     },
     "search": {
       "name": "Property search",
-      "state": "operational",
-      "since": "2026-12-21T18:50:38.630Z",
+      "state": "unknown",
+      "since": "2026-12-21T23:35:13.745Z",
       "checks": [
         "search-idx-provider"
       ]
     },
     "calculators": {
       "name": "Intelligence calculators",
-      "state": "unknown",
-      "since": "2026-12-21T18:50:38.630Z",
+      "state": "operational",
+      "since": "2026-12-21T23:35:13.745Z",
       "checks": [
         "calculators-api-analyze"
       ]
     },
     "inquiry": {
       "name": "Inquiry form",
-      "state": "unknown",
-      "since": "2026-12-21T18:50:38.630Z",
+      "state": "operational",
+      "since": "2026-12-21T23:35:13.745Z",
       "checks": [
         "inquiry-preflight",
         "inquiry-queue",
@@ -52,8 +52,8 @@
     },
     "staff-site": {
       "name": "Staff site",
-      "state": "unknown",
-      "since": "2026-12-21T18:50:38.630Z",
+      "state": "operational",
+      "since": "2026-12-21T23:35:13.745Z",
       "checks": [
         "staff-api-auth"
       ]
@@ -78,8 +78,8 @@
     },
     "tls": {
       "name": "TLS certificates",
-      "state": "operational",
-      "since": "2026-12-21T18:50:38.630Z",
+      "state": "unknown",
+      "since": "2026-12-21T23:35:13.745Z",
       "checks": [
         "tls-api",
         "tls-public",
@@ -89,8 +89,8 @@
     },
     "domain": {
       "name": "Domain registration",
-      "state": "operational",
-      "since": "2026-12-21T18:50:38.630Z",
+      "state": "unknown",
+      "since": "2026-12-21T23:35:13.745Z",
       "checks": [
         "domain-delegation",
         "domain-expiry",
@@ -535,12 +535,12 @@
       "suite": "fast",
       "ok": true,
       "status": 200,
-      "latency_ms": 187,
+      "latency_ms": 227,
       "detail": "",
-      "checked_at": "2026-12-21T17:09:35.798Z",
+      "checked_at": "2026-12-21T23:35:13.701Z",
       "consecutive_failures": 0,
-      "consecutive_successes": 11,
-      "last_ok_at": "2026-12-21T17:09:35.798Z",
+      "consecutive_successes": 12,
+      "last_ok_at": "2026-12-21T23:35:13.701Z",
       "last_failure_at": null,
       "failing_since": null,
       "suites": [
@@ -555,12 +555,12 @@
       "suite": "fast",
       "ok": true,
       "status": 301,
-      "latency_ms": 113,
+      "latency_ms": 145,
       "detail": "",
-      "checked_at": "2026-12-21T17:09:35.798Z",
+      "checked_at": "2026-12-21T23:35:13.701Z",
       "consecutive_failures": 0,
-      "consecutive_successes": 11,
-      "last_ok_at": "2026-12-21T17:09:35.798Z",
+      "consecutive_successes": 12,
+      "last_ok_at": "2026-12-21T23:35:13.701Z",
       "last_failure_at": null,
       "failing_since": null,
       "suites": [
@@ -575,12 +575,12 @@
       "suite": "fast",
       "ok": true,
       "status": 200,
-      "latency_ms": 6856,
+      "latency_ms": 6424,
       "detail": "",
-      "checked_at": "2026-12-21T17:09:35.798Z",
+      "checked_at": "2026-12-21T23:35:13.701Z",
       "consecutive_failures": 0,
-      "consecutive_successes": 11,
-      "last_ok_at": "2026-12-21T17:09:35.798Z",
+      "consecutive_successes": 12,
+      "last_ok_at": "2026-12-21T23:35:13.701Z",
       "last_failure_at": null,
       "failing_since": null,
       "suites": [
@@ -595,12 +595,12 @@
       "suite": "fast",
       "ok": true,
       "status": 200,
-      "latency_ms": 96,
+      "latency_ms": 79,
       "detail": "",
-      "checked_at": "2026-12-21T17:09:35.798Z",
+      "checked_at": "2026-12-21T23:35:13.701Z",
       "consecutive_failures": 0,
-      "consecutive_successes": 11,
-      "last_ok_at": "2026-12-21T17:09:35.798Z",
+      "consecutive_successes": 12,
+      "last_ok_at": "2026-12-21T23:35:13.701Z",
       "last_failure_at": null,
       "failing_since": null,
       "suites": [
@@ -615,12 +615,12 @@
       "suite": "fast",
       "ok": true,
       "status": 200,
-      "latency_ms": 96,
+      "latency_ms": 79,
       "detail": "",
-      "checked_at": "2026-12-21T17:09:35.798Z",
+      "checked_at": "2026-12-21T23:35:13.701Z",
       "consecutive_failures": 0,
-      "consecutive_successes": 11,
-      "last_ok_at": "2026-12-21T17:09:35.798Z",
+      "consecutive_successes": 12,
+      "last_ok_at": "2026-12-21T23:35:13.701Z",
       "last_failure_at": null,
       "failing_since": null,
       "suites": [
@@ -635,12 +635,12 @@
       "suite": "fast",
       "ok": true,
       "status": 200,
-      "latency_ms": 96,
+      "latency_ms": 73,
       "detail": "",
-      "checked_at": "2026-12-21T17:09:35.798Z",
+      "checked_at": "2026-12-21T23:35:13.701Z",
       "consecutive_failures": 0,
-      "consecutive_successes": 11,
-      "last_ok_at": "2026-12-21T17:09:35.798Z",
+      "consecutive_successes": 12,
+      "last_ok_at": "2026-12-21T23:35:13.701Z",
       "last_failure_at": null,
       "failing_since": null,
       "suites": [
@@ -655,12 +655,12 @@
       "suite": "fast",
       "ok": true,
       "status": 200,
-      "latency_ms": 103,
+      "latency_ms": 91,
       "detail": "",
-      "checked_at": "2026-12-21T17:09:35.798Z",
+      "checked_at": "2026-12-21T23:35:13.701Z",
       "consecutive_failures": 0,
-      "consecutive_successes": 11,
-      "last_ok_at": "2026-12-21T17:09:35.798Z",
+      "consecutive_successes": 12,
+      "last_ok_at": "2026-12-21T23:35:13.701Z",
       "last_failure_at": null,
       "failing_since": null,
       "suites": [
@@ -675,12 +675,12 @@
       "suite": "fast",
       "ok": true,
       "status": 200,
-      "latency_ms": 87,
+      "latency_ms": 73,
       "detail": "",
-      "checked_at": "2026-12-21T17:09:35.798Z",
+      "checked_at": "2026-12-21T23:35:13.701Z",
       "consecutive_failures": 0,
-      "consecutive_successes": 11,
-      "last_ok_at": "2026-12-21T17:09:35.798Z",
+      "consecutive_successes": 12,
+      "last_ok_at": "2026-12-21T23:35:13.701Z",
       "last_failure_at": null,
       "failing_since": null,
       "suites": [
@@ -695,12 +695,12 @@
       "suite": "fast",
       "ok": true,
       "status": 405,
-      "latency_ms": 108,
+      "latency_ms": 87,
       "detail": "",
-      "checked_at": "2026-12-21T17:09:35.798Z",
+      "checked_at": "2026-12-21T23:35:13.701Z",
       "consecutive_failures": 0,
-      "consecutive_successes": 11,
-      "last_ok_at": "2026-12-21T17:09:35.798Z",
+      "consecutive_successes": 12,
+      "last_ok_at": "2026-12-21T23:35:13.701Z",
       "last_failure_at": null,
       "failing_since": null,
       "suites": [
@@ -715,12 +715,12 @@
       "suite": "fast",
       "ok": true,
       "status": 401,
-      "latency_ms": 96,
+      "latency_ms": 75,
       "detail": "",
-      "checked_at": "2026-12-21T17:09:35.798Z",
+      "checked_at": "2026-12-21T23:35:13.701Z",
       "consecutive_failures": 0,
-      "consecutive_successes": 11,
-      "last_ok_at": "2026-12-21T17:09:35.798Z",
+      "consecutive_successes": 12,
+      "last_ok_at": "2026-12-21T23:35:13.701Z",
       "last_failure_at": null,
       "failing_since": null,
       "suites": [
@@ -735,12 +735,12 @@
       "suite": "fast",
       "ok": true,
       "status": 401,
-      "latency_ms": 102,
+      "latency_ms": 76,
       "detail": "",
-      "checked_at": "2026-12-21T17:09:35.798Z",
+      "checked_at": "2026-12-21T23:35:13.701Z",
       "consecutive_failures": 0,
-      "consecutive_successes": 11,
-      "last_ok_at": "2026-12-21T17:09:35.798Z",
+      "consecutive_successes": 12,
+      "last_ok_at": "2026-12-21T23:35:13.701Z",
       "last_failure_at": null,
       "failing_since": null,
       "suites": [
@@ -751,8 +751,8 @@
   },
   "last_runs": {
     "fast": {
-      "at": "2026-12-21T17:09:27.039Z",
-      "region": null
+      "at": "2026-12-21T23:35:05.441Z",
+      "region": "westcentralus"
     },
     "slow": {
       "at": "2026-12-21T18:50:30.912Z",
