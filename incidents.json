@@ -350,12 +350,12 @@
         "ok": true,
         "status": 200,
         "detail": "",
-        "at": "2026-12-23T17:40:42.717Z",
+        "at": "2026-12-25T21:16:17.506Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 19,
+        "oks": 20,
         "failing_since": null,
         "recent": "111111111111"
       },
@@ -367,12 +367,12 @@
         "ok": true,
         "status": 301,
         "detail": "",
-        "at": "2026-12-23T17:40:42.717Z",
+        "at": "2026-12-25T21:16:17.506Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 19,
+        "oks": 20,
         "failing_since": null,
         "recent": "111111111111"
       },
@@ -384,12 +384,12 @@
         "ok": true,
         "status": 200,
         "detail": "",
-        "at": "2026-12-23T17:40:42.717Z",
+        "at": "2026-12-25T21:16:17.506Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 19,
+        "oks": 20,
         "failing_since": null,
         "recent": "111111111111"
       },
@@ -401,12 +401,12 @@
         "ok": true,
         "status": 200,
         "detail": "",
-        "at": "2026-12-23T17:40:42.717Z",
+        "at": "2026-12-25T21:16:17.506Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 19,
+        "oks": 20,
         "failing_since": null,
         "recent": "111111111111"
       },
@@ -418,12 +418,12 @@
         "ok": true,
         "status": 200,
         "detail": "",
-        "at": "2026-12-23T17:40:42.717Z",
+        "at": "2026-12-25T21:16:17.506Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 19,
+        "oks": 20,
         "failing_since": null,
         "recent": "111111111111"
       },
@@ -435,12 +435,12 @@
         "ok": true,
         "status": 200,
         "detail": "",
-        "at": "2026-12-23T17:40:42.717Z",
+        "at": "2026-12-25T21:16:17.506Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 19,
+        "oks": 20,
         "failing_since": null,
         "recent": "111111111111"
       },
@@ -452,12 +452,12 @@
         "ok": true,
         "status": 200,
         "detail": "",
-        "at": "2026-12-23T17:40:42.717Z",
+        "at": "2026-12-25T21:16:17.506Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 19,
+        "oks": 20,
         "failing_since": null,
         "recent": "111111111111"
       },
@@ -469,12 +469,12 @@
         "ok": true,
         "status": 200,
         "detail": "",
-        "at": "2026-12-23T17:40:42.717Z",
+        "at": "2026-12-25T21:16:17.506Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 19,
+        "oks": 20,
         "failing_since": null,
         "recent": "111111111111"
       },
@@ -486,12 +486,12 @@
         "ok": true,
         "status": 405,
         "detail": "",
-        "at": "2026-12-23T17:40:42.717Z",
+        "at": "2026-12-25T21:16:17.506Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 19,
+        "oks": 20,
         "failing_since": null,
         "recent": "111111111111"
       },
@@ -503,12 +503,12 @@
         "ok": true,
         "status": 401,
         "detail": "",
-        "at": "2026-12-23T17:40:42.717Z",
+        "at": "2026-12-25T21:16:17.506Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 19,
+        "oks": 20,
         "failing_since": null,
         "recent": "111111111111"
       },
@@ -520,18 +520,18 @@
         "ok": true,
         "status": 401,
         "detail": "",
-        "at": "2026-12-23T17:40:42.717Z",
+        "at": "2026-12-25T21:16:17.506Z",
         "suites": [
           "fast"
         ],
         "fails": 0,
-        "oks": 19,
+        "oks": 20,
         "failing_since": null,
         "recent": "111111111111"
       }
     },
     "runs": {
-      "fast": "2026-12-23T17:40:34.825Z",
+      "fast": "2026-12-25T21:16:09.533Z",
       "slow": "2026-12-25T19:42:41.898Z"
     },
     "blind": {
@@ -539,9 +539,9 @@
       "since": null
     },
     "cloudflare": {
-      "streak": 16,
-      "since": "2026-12-23T22:14:46.776Z",
-      "active": true
+      "streak": 0,
+      "since": null,
+      "active": false
     },
     "incidents": {
       "monitoring": {
@@ -555,7 +555,7 @@
         "hand_closed": false,
         "webhooked": true,
         "budget_noted": [],
-        "clear": 0,
+        "clear": 1,
         "ever": [],
         "hard": false,
         "reason": "Cloudflare has refused the monitor's requests to the website in 16 runs since 2026-12-23T22:14:46.776Z, while nothing else failed. Visitors may be fine; the monitor cannot see the pages. The fast checks have not run since 2026-12-23T17:40:34.825Z (more than 45 minutes)",
@@ -568,7 +568,7 @@
       "monitoring": []
     },
     "comment_reads": {
-      "127": "2026-12-25T19:42:49.270Z"
+      "127": "2026-12-25T21:16:17.667Z"
     }
   },
   "open": [
