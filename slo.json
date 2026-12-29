@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-29T04:53:36.010Z",
+  "generated_at": "2026-12-29T10:44:25.729Z",
   "window_days": 28,
   "slos": [
     {
@@ -94,7 +94,7 @@
       "burn": {
         "1h": null,
         "6h": null,
-        "3d": 8.33
+        "3d": 8
       },
       "enough_data": false,
       "kind": "latency",
@@ -222,7 +222,7 @@
   "probe_interval_minutes": 5,
   "inputs": {
     "history_files": 29,
-    "lines": 164,
+    "lines": 165,
     "skipped_lines": 0,
     "unknown_slis": []
   }
