@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T10:35:17.877Z",
+  "generated_at": "2026-12-31T18:10:52.664Z",
   "window_days": 28,
   "slos": [
     {
@@ -61,8 +61,8 @@
       "component": "api",
       "target": 0.995,
       "accepted": false,
-      "good": 99,
-      "total": 99,
+      "good": 102,
+      "total": 102,
       "attainment": 1,
       "budget_remaining": 1,
       "burn": {
@@ -73,13 +73,13 @@
       "enough_data": false,
       "kind": "availability",
       "threshold_ms": null,
-      "runs": 33,
+      "runs": 34,
       "bad_runs": 0,
-      "coverage": 0.0041,
+      "coverage": 0.0042,
       "budget_minutes": 201.6,
       "budget_state": "unknown",
       "first_event_at": "2026-12-12T08:48:17.146Z",
-      "last_event_at": "2026-12-31T10:35:16.167Z"
+      "last_event_at": "2026-12-31T18:10:44.490Z"
     },
     {
       "id": "api-latency",
@@ -87,25 +87,25 @@
       "component": "api",
       "target": 0.95,
       "accepted": false,
-      "good": 36,
-      "total": 66,
-      "attainment": 0.545455,
-      "budget_remaining": -8.0909,
+      "good": 37,
+      "total": 68,
+      "attainment": 0.544118,
+      "budget_remaining": -8.1176,
       "burn": {
-        "1h": 0,
-        "6h": 0,
-        "3d": 8.33
+        "1h": 10,
+        "6h": 10,
+        "3d": 8.57
       },
       "enough_data": false,
       "kind": "latency",
       "threshold_ms": 1000,
-      "runs": 33,
-      "bad_runs": 30,
-      "coverage": 0.0041,
+      "runs": 34,
+      "bad_runs": 31,
+      "coverage": 0.0042,
       "budget_minutes": 2016,
       "budget_state": "unknown",
       "first_event_at": "2026-12-12T08:48:17.146Z",
-      "last_event_at": "2026-12-31T10:35:16.167Z"
+      "last_event_at": "2026-12-31T18:10:44.490Z"
     },
     {
       "id": "calculators-availability",
@@ -139,8 +139,8 @@
       "component": "inquiry",
       "target": 0.995,
       "accepted": false,
-      "good": 99,
-      "total": 99,
+      "good": 102,
+      "total": 102,
       "attainment": 1,
       "budget_remaining": 1,
       "burn": {
@@ -151,13 +151,13 @@
       "enough_data": false,
       "kind": "availability",
       "threshold_ms": null,
-      "runs": 33,
+      "runs": 34,
       "bad_runs": 0,
-      "coverage": 0.0041,
+      "coverage": 0.0042,
       "budget_minutes": 201.6,
       "budget_state": "unknown",
       "first_event_at": "2026-12-12T08:48:17.146Z",
-      "last_event_at": "2026-12-31T10:35:16.167Z"
+      "last_event_at": "2026-12-31T18:10:44.490Z"
     },
     {
       "id": "staff-availability",
@@ -165,8 +165,8 @@
       "component": "staff-site",
       "target": 0.995,
       "accepted": false,
-      "good": 33,
-      "total": 33,
+      "good": 34,
+      "total": 34,
       "attainment": 1,
       "budget_remaining": 1,
       "burn": {
@@ -177,13 +177,13 @@
       "enough_data": false,
       "kind": "availability",
       "threshold_ms": null,
-      "runs": 33,
+      "runs": 34,
       "bad_runs": 0,
-      "coverage": 0.0041,
+      "coverage": 0.0042,
       "budget_minutes": 201.6,
       "budget_state": "unknown",
       "first_event_at": "2026-12-12T08:48:17.146Z",
-      "last_event_at": "2026-12-31T10:35:16.167Z"
+      "last_event_at": "2026-12-31T18:10:44.490Z"
     }
   ],
   "burn_alerts": [],
@@ -222,7 +222,7 @@
   "probe_interval_minutes": 5,
   "inputs": {
     "history_files": 29,
-    "lines": 176,
+    "lines": 177,
     "skipped_lines": 0,
     "unknown_slis": []
   }
